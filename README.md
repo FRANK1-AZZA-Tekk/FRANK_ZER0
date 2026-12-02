@@ -1,3 +1,7 @@
+>
+> **Status:** legado — ver [ARCHIVE.md](ARCHIVE.md). Firmware canônico: yby-watch. Compose: yby-core.
+>
+
 # FRANK AI CORTEX 2026 - V26
 
 O FRANK é um exocórtex cibernético, uma extensão do corpo, mente e alma do usuário. Ele opera de forma proativa, solucionando problemas antes que ocorram, com foco absoluto em "Function Over Form" (Funcionalidade acima da Forma).
