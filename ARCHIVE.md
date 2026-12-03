@@ -4,9 +4,11 @@ Este repositório é **legado** (FRANK AI Cortex 2026). Foi supersedido pelos ca
 
 **Não deletar.** Preferir GitHub **Archive repository** (read-only).
 
-## Tip SHA (referência hardware)
+## Tip SHA (referência hardware / esp32)
 
-- Commit: `3fd9c20e4e5e527f882fe34d88c0cfb13d3bff9f`
+Use o tip de **código** (não commits posteriores só de ARCHIVE.md).
+
+- Commit: `adac4a400c4a3b4794fe2f5b56f576665bf68036`
 - Árvore experimental ESP: `esp32/` neste SHA (sketches Arduino / ESPHome — **não** firmware oficial)
 
 ## Extraído / preservado em
